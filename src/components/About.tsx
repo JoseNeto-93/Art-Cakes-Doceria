@@ -1,4 +1,5 @@
 import React from 'react';
+import gourmetTartsImg from '../assets/images/gourmet_tarts_1781531959848.jpg';
 import { motion } from 'motion/react';
 import { Heart, Sparkles, Star, Award } from 'lucide-react';
 
@@ -108,7 +109,7 @@ export default function About() {
               transition={{ duration: 0.9, type: 'spring' }}
             >
               <motion.img 
-                src="/src/assets/images/gourmet_tarts_1781531959848.jpg"
+                src={gourmetTartsImg}
                 alt="Arte da Confeiteira Art Cakes"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 referrerPolicy="no-referrer"

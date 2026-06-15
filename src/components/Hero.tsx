@@ -1,4 +1,5 @@
 import React from 'react';
+import heroImg from '../assets/images/hero_cake_1781531919704.jpg';
 import { motion } from 'motion/react';
 import { Sparkles, MessageCircle, BookOpen, Menu, X, MapPin, Instagram } from 'lucide-react';
 
@@ -21,7 +22,7 @@ export default function Hero() {
       {/* Background Image with warm glass-like gradient overlay */}
       <div className="absolute inset-0 z-0">
         <motion.img
-          src="/src/assets/images/hero_cake_1781531919704.jpg"
+          src={heroImg}
           alt="Art Cakes Doceria Premium Background"
           className="w-full h-full object-cover object-center scale-105"
           referrerPolicy="no-referrer"
