@@ -1,0 +1,6 @@
+{
+  "name": "Art Cakes Doceria",
+  "description": "Landing page premium e moderna para a Art Cakes Doceria em Itapetininga-SP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
